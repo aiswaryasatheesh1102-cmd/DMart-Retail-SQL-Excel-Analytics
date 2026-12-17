@@ -1,0 +1,151 @@
+sku_id,category,product,gross_profit,category_rank
+134,Apparel,Socks variant 4,5264385.27,1
+150,Apparel,Shirt variant 5,4980661.42,2
+135,Apparel,Socks variant 5,4853248.76,3
+149,Apparel,Shirt variant 4,2988469.42,4
+130,Apparel,T-shirt variant 5,2859340.8,5
+139,Apparel,Towel variant 4,2777376.85,6
+147,Apparel,Shirt variant 2,2505304.3,7
+148,Apparel,Shirt variant 3,2264707.2600000002,8
+138,Apparel,Towel variant 3,1959293.2999999998,9
+144,Apparel,Leggings variant 4,1950395.52,10
+141,Apparel,Leggings variant 1,1839292.93,11
+132,Apparel,Socks variant 2,1751122.56,12
+143,Apparel,Leggings variant 3,1651749.27,13
+145,Apparel,Leggings variant 5,1540101.5,14
+127,Apparel,T-shirt variant 2,1530304.9,15
+137,Apparel,Towel variant 2,1225753.52,16
+129,Apparel,T-shirt variant 4,1109221.92,17
+131,Apparel,Socks variant 1,993933.47,18
+128,Apparel,T-shirt variant 3,982081.8999999999,19
+140,Apparel,Towel variant 5,873558.09,20
+126,Apparel,T-shirt variant 1,849570.99,21
+133,Apparel,Socks variant 3,804495.87,22
+146,Apparel,Shirt variant 1,727325.86,23
+136,Apparel,Towel variant 1,574966.63,24
+142,Apparel,Leggings variant 2,422454.97000000003,25
+75,Dairy,Cheese variant 5,6691382.25,1
+54,Dairy,Milk variant 4,6132934.6,2
+65,Dairy,Paneer variant 5,6100428.62,3
+68,Dairy,Butter variant 3,4628729.38,4
+69,Dairy,Butter variant 4,4506564.4,5
+64,Dairy,Paneer variant 4,3475880.6,6
+53,Dairy,Milk variant 3,3138343.66,7
+59,Dairy,Curd variant 4,3020367.6,8
+57,Dairy,Curd variant 2,2799887.0,9
+73,Dairy,Cheese variant 3,2187396.96,10
+58,Dairy,Curd variant 3,1702565.22,11
+52,Dairy,Milk variant 2,1624317.7,12
+63,Dairy,Paneer variant 3,1255901.77,13
+72,Dairy,Cheese variant 2,1172159.27,14
+71,Dairy,Cheese variant 1,1066645.46,15
+51,Dairy,Milk variant 1,1020413.75,16
+62,Dairy,Paneer variant 2,918934.56,17
+67,Dairy,Butter variant 2,918368.57,18
+61,Dairy,Paneer variant 1,867469.03,19
+60,Dairy,Curd variant 5,825077.2,20
+74,Dairy,Cheese variant 4,795589.92,21
+55,Dairy,Milk variant 5,770413.0,22
+70,Dairy,Butter variant 5,575599.51,23
+56,Dairy,Curd variant 1,380370.95,24
+66,Dairy,Butter variant 1,371654.34,25
+125,Household,Mop variant 5,6134253.87,1
+115,Household,Tissues variant 5,5870055.51,2
+119,Household,Dishwash variant 4,5434133.3,3
+114,Household,Tissues variant 4,4283059.7,4
+110,Household,Cleaner variant 5,4235445.45,5
+120,Household,Dishwash variant 5,3855687.9200000004,6
+104,Household,Detergent variant 4,3833184.2,7
+118,Household,Dishwash variant 3,2574932.43,8
+123,Household,Mop variant 3,2414654.18,9
+124,Household,Mop variant 4,1982203.2000000002,10
+108,Household,Cleaner variant 3,1927606.66,11
+117,Household,Dishwash variant 2,1521741.83,12
+111,Household,Tissues variant 1,1468835.56,13
+113,Household,Tissues variant 3,1378919.54,14
+105,Household,Detergent variant 5,1359512.66,15
+101,Household,Detergent variant 1,1306901.85,16
+109,Household,Cleaner variant 4,977627.75,17
+112,Household,Tissues variant 2,761086.64,18
+107,Household,Cleaner variant 2,718981.0599999999,19
+103,Household,Detergent variant 3,635900.85,20
+121,Household,Mop variant 1,548867.5700000001,21
+106,Household,Cleaner variant 1,510096.26,22
+102,Household,Detergent variant 2,482814.1,23
+122,Household,Mop variant 2,481171.27,24
+116,Household,Dishwash variant 1,410522.28,25
+45,Packaged food,Cereal variant 5,5760442.03,1
+40,Packaged food,Tea variant 5,5101351.52,2
+38,Packaged food,Tea variant 3,4812188.6899999995,3
+44,Packaged food,Cereal variant 4,4770625.28,4
+43,Packaged food,Cereal variant 3,3788909.7199999997,5
+32,Packaged food,Noodles variant 2,3180340.0300000003,6
+50,Packaged food,Snacks variant 5,2563767.41,7
+39,Packaged food,Tea variant 4,2282470.39,8
+30,Packaged food,Biscuits variant 5,2255194.21,9
+33,Packaged food,Noodles variant 3,1972063.84,10
+29,Packaged food,Biscuits variant 4,1858751.36,11
+27,Packaged food,Biscuits variant 2,1513387.65,12
+37,Packaged food,Tea variant 2,1414486.94,13
+35,Packaged food,Noodles variant 5,1094720.51,14
+48,Packaged food,Snacks variant 3,1041338.58,15
+49,Packaged food,Snacks variant 4,1022349.5800000001,16
+28,Packaged food,Biscuits variant 3,853245.96,17
+47,Packaged food,Snacks variant 2,769934.65,18
+46,Packaged food,Snacks variant 1,756710.37,19
+41,Packaged food,Cereal variant 1,738978.9,20
+34,Packaged food,Noodles variant 4,737652.66,21
+36,Packaged food,Tea variant 1,737474.55,22
+31,Packaged food,Noodles variant 1,724881.6900000001,23
+26,Packaged food,Biscuits variant 1,655975.59,24
+42,Packaged food,Cereal variant 2,643471.5,25
+80,Personal care,Soap variant 5,6544162.57,1
+79,Personal care,Soap variant 4,6102233.73,2
+85,Personal care,Shampoo variant 5,5416181.07,3
+90,Personal care,Toothpaste variant 5,4716443.0600000005,4
+100,Personal care,Face wash variant 5,3854612.18,5
+83,Personal care,Shampoo variant 3,3742146.75,6
+94,Personal care,Lotion variant 4,3359335.0,7
+84,Personal care,Shampoo variant 4,3283962.96,8
+88,Personal care,Toothpaste variant 3,2857845.9,9
+78,Personal care,Soap variant 3,2675804.9499999997,10
+95,Personal care,Lotion variant 5,2146279.7199999997,11
+98,Personal care,Face wash variant 3,2129986.5,12
+89,Personal care,Toothpaste variant 4,1488843.72,13
+93,Personal care,Lotion variant 3,1477037.85,14
+81,Personal care,Shampoo variant 1,1439208.73,15
+97,Personal care,Face wash variant 2,1438568.64,16
+76,Personal care,Soap variant 1,1408341.98,17
+99,Personal care,Face wash variant 4,1374349.95,18
+96,Personal care,Face wash variant 1,1332243.8699999999,19
+82,Personal care,Shampoo variant 2,1180638.36,20
+87,Personal care,Toothpaste variant 2,1069191.9,21
+92,Personal care,Lotion variant 2,1054296.2999999998,22
+77,Personal care,Soap variant 2,826085.48,23
+86,Personal care,Toothpaste variant 1,482501.6,24
+91,Personal care,Lotion variant 1,317545.26,25
+5,Staples,Rice variant 5,2239379.78,1
+18,Staples,Sugar variant 3,2228287.71,2
+24,Staples,Oil variant 4,1842145.8,3
+15,Staples,Dal variant 5,1594688.5999999999,4
+10,Staples,Atta variant 5,1547554.74,5
+3,Staples,Rice variant 3,1440244.76,6
+4,Staples,Rice variant 4,1432842.3,7
+19,Staples,Sugar variant 4,1418766.4,8
+25,Staples,Oil variant 5,1161452.3699999999,9
+13,Staples,Dal variant 3,1041177.6,10
+9,Staples,Atta variant 4,1018953.2200000001,11
+17,Staples,Sugar variant 2,693934.81,12
+8,Staples,Atta variant 3,591654.9,13
+12,Staples,Dal variant 2,461710.89999999997,14
+6,Staples,Atta variant 1,423624.93,15
+14,Staples,Dal variant 4,370381.88,16
+23,Staples,Oil variant 3,325392.72000000003,17
+20,Staples,Sugar variant 5,311638.24,18
+22,Staples,Oil variant 2,300294.9,19
+21,Staples,Oil variant 1,284668.88,20
+1,Staples,Rice variant 1,217546.15000000002,21
+16,Staples,Sugar variant 1,202209.77,22
+11,Staples,Dal variant 1,199326.85999999993,23
+2,Staples,Rice variant 2,172524.15,24
+7,Staples,Atta variant 2,120089.44,25

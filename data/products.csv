@@ -1,0 +1,151 @@
+sku_id,category,product,mrp,unit_cost
+1,Staples,Rice variant 1,155.0,136.06
+2,Staples,Rice variant 2,95.0,82.15
+3,Staples,Rice variant 3,540.0,452.44
+4,Staples,Rice variant 4,790.0,684.2
+5,Staples,Rice variant 5,962.5,818.73
+6,Staples,Atta variant 1,162.5,136.3
+7,Staples,Atta variant 2,40.0,33.08
+8,Staples,Atta variant 3,210.0,174.54
+9,Staples,Atta variant 4,510.0,438.88
+10,Staples,Atta variant 5,437.5,355.69
+11,Staples,Dal variant 1,127.5,111.29
+12,Staples,Dal variant 2,280.0,244.5
+13,Staples,Dal variant 3,390.0,326.72
+14,Staples,Dal variant 4,130.0,107.76
+15,Staples,Dal variant 5,950.0,827.7
+16,Staples,Sugar variant 1,140.0,122.43
+17,Staples,Sugar variant 2,225.0,184.94
+18,Staples,Sugar variant 3,652.5,533.76
+19,Staples,Sugar variant 4,540.0,453.38
+20,Staples,Sugar variant 5,200.0,175.36
+21,Staples,Oil variant 1,92.5,76.39
+22,Staples,Oil variant 2,90.0,73.81
+23,Staples,Oil variant 3,150.0,128.01
+24,Staples,Oil variant 4,660.0,551.43
+25,Staples,Oil variant 5,675.0,586.31
+26,Packaged food,Biscuits variant 1,132.5,102.11
+27,Packaged food,Biscuits variant 2,210.0,147.37
+28,Packaged food,Biscuits variant 3,127.5,91.13
+29,Packaged food,Biscuits variant 4,290.0,210.31
+30,Packaged food,Biscuits variant 5,487.5,378.85
+31,Packaged food,Noodles variant 1,140.0,106.71
+32,Packaged food,Noodles variant 2,445.0,313.13
+33,Packaged food,Noodles variant 3,270.0,190.12
+34,Packaged food,Noodles variant 4,150.0,115.19
+35,Packaged food,Noodles variant 5,150.0,103.09
+36,Packaged food,Tea variant 1,147.5,112.47
+37,Packaged food,Tea variant 2,175.0,117.63
+38,Packaged food,Tea variant 3,600.0,406.39
+39,Packaged food,Tea variant 4,480.0,369.71
+40,Packaged food,Tea variant 5,887.5,660.84
+41,Packaged food,Cereal variant 1,165.0,128.7
+42,Packaged food,Cereal variant 2,125.0,95.68
+43,Packaged food,Cereal variant 3,592.5,429.29
+44,Packaged food,Cereal variant 4,820.0,606.82
+45,Packaged food,Cereal variant 5,1025.0,762.69
+46,Packaged food,Snacks variant 1,90.0,59.43
+47,Packaged food,Snacks variant 2,125.0,91.08
+48,Packaged food,Snacks variant 3,142.5,98.92
+49,Packaged food,Snacks variant 4,220.0,171.29
+50,Packaged food,Snacks variant 5,350.0,241.19
+51,Dairy,Milk variant 1,155.0,111.06
+52,Dairy,Milk variant 2,285.0,212.77
+53,Dairy,Milk variant 3,502.5,364.78
+54,Dairy,Milk variant 4,780.0,530.0
+55,Dairy,Milk variant 5,112.5,79.29
+56,Dairy,Curd variant 1,55.0,38.75
+57,Dairy,Curd variant 2,380.0,264.05
+58,Dairy,Curd variant 3,382.5,300.03
+59,Dairy,Curd variant 4,630.0,490.05
+60,Dairy,Curd variant 5,100.0,66.65
+61,Dairy,Paneer variant 1,102.5,68.05
+62,Dairy,Paneer variant 2,150.0,109.34
+63,Dairy,Paneer variant 3,157.5,106.81
+64,Dairy,Paneer variant 4,460.0,313.8
+65,Dairy,Paneer variant 5,900.0,643.27
+66,Dairy,Butter variant 1,67.5,50.47
+67,Dairy,Butter variant 2,140.0,101.43
+68,Dairy,Butter variant 3,562.5,377.67
+69,Dairy,Butter variant 4,840.0,633.88
+70,Dairy,Butter variant 5,125.0,98.04
+71,Dairy,Cheese variant 1,135.0,91.39
+72,Dairy,Cheese variant 2,235.0,180.12
+73,Dairy,Cheese variant 3,285.0,192.97
+74,Dairy,Cheese variant 4,180.0,141.84
+75,Dairy,Cheese variant 5,875.0,600.04
+76,Personal care,Soap variant 1,190.0,131.63
+77,Personal care,Soap variant 2,120.0,84.92
+78,Personal care,Soap variant 3,585.0,454.48
+79,Personal care,Soap variant 4,750.0,508.39
+80,Personal care,Soap variant 5,775.0,515.37
+81,Personal care,Shampoo variant 1,192.5,133.65
+82,Personal care,Shampoo variant 2,165.0,115.53
+83,Personal care,Shampoo variant 3,442.5,292.35
+84,Personal care,Shampoo variant 4,550.0,406.27
+85,Personal care,Shampoo variant 5,925.0,681.53
+86,Personal care,Toothpaste variant 1,97.5,74.93
+87,Personal care,Toothpaste variant 2,255.0,203.25
+88,Personal care,Toothpaste variant 3,585.0,449.15
+89,Personal care,Toothpaste variant 4,360.0,287.64
+90,Personal care,Toothpaste variant 5,1100.0,870.93
+91,Personal care,Lotion variant 1,40.0,26.93
+92,Personal care,Lotion variant 2,250.0,197.52
+93,Personal care,Lotion variant 3,285.0,216.89
+94,Personal care,Lotion variant 4,700.0,539.0
+95,Personal care,Lotion variant 5,300.0,209.62
+96,Personal care,Face wash variant 1,202.5,145.66
+97,Personal care,Face wash variant 2,195.0,134.58
+98,Personal care,Face wash variant 3,450.0,348.0
+99,Personal care,Face wash variant 4,200.0,141.55
+100,Personal care,Face wash variant 5,662.5,490.71
+101,Household,Detergent variant 1,167.5,113.74
+102,Household,Detergent variant 2,70.0,49.4
+103,Household,Detergent variant 3,150.0,118.73
+104,Household,Detergent variant 4,510.0,350.84
+105,Household,Detergent variant 5,262.5,200.86
+106,Household,Cleaner variant 1,80.0,57.99
+107,Household,Cleaner variant 2,125.0,92.62
+108,Household,Cleaner variant 3,322.5,237.11
+109,Household,Cleaner variant 4,170.0,125.45
+110,Household,Cleaner variant 5,975.0,766.64
+111,Household,Tissues variant 1,192.5,131.47
+112,Household,Tissues variant 2,95.0,63.68
+113,Household,Tissues variant 3,285.0,221.36
+114,Household,Tissues variant 4,700.0,512.83
+115,Household,Tissues variant 5,737.5,496.82
+116,Household,Dishwash variant 1,72.5,54.15
+117,Household,Dishwash variant 2,285.0,217.42
+118,Household,Dishwash variant 3,495.0,376.23
+119,Household,Dishwash variant 4,790.0,558.8
+120,Household,Dishwash variant 5,875.0,681.04
+121,Household,Mop variant 1,112.5,86.57
+122,Household,Mop variant 2,75.0,53.92
+123,Household,Mop variant 3,577.5,457.07
+124,Household,Mop variant 4,480.0,380.16
+125,Household,Mop variant 5,1025.0,751.58
+126,Apparel,T-shirt variant 1,187.5,145.87
+127,Apparel,T-shirt variant 2,365.0,287.91
+128,Apparel,T-shirt variant 3,232.5,183.77
+129,Apparel,T-shirt variant 4,160.0,112.88
+130,Apparel,T-shirt variant 5,475.0,353.15
+131,Apparel,Socks variant 1,200.0,153.11
+132,Apparel,Socks variant 2,420.0,333.66
+133,Apparel,Socks variant 3,135.0,100.08
+134,Apparel,Socks variant 4,820.0,591.11
+135,Apparel,Socks variant 5,600.0,401.48
+136,Apparel,Towel variant 1,85.0,60.03
+137,Apparel,Towel variant 2,240.0,183.98
+138,Apparel,Towel variant 3,435.0,340.03
+139,Apparel,Towel variant 4,460.0,338.55
+140,Apparel,Towel variant 5,212.5,169.72
+141,Apparel,Leggings variant 1,217.5,143.6
+142,Apparel,Leggings variant 2,100.0,78.97
+143,Apparel,Leggings variant 3,262.5,191.41
+144,Apparel,Leggings variant 4,240.0,160.64
+145,Apparel,Leggings variant 5,200.0,135.38
+146,Apparel,Shirt variant 1,137.5,104.51
+147,Apparel,Shirt variant 2,320.0,218.65
+148,Apparel,Shirt variant 3,345.0,246.46
+149,Apparel,Shirt variant 4,750.0,599.18
+150,Apparel,Shirt variant 5,975.0,739.13
